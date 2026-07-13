@@ -1,3 +1,6 @@
+# colab link 
+https://colab.research.google.com/drive/1c-0polJ7HSLhECvu7fm_CAcUHgaOCqhg#scrollTo=quNF2zHr9tLb
+
 # Question Pair Similarity Detection
 
 A Siamese BERT network trained with triplet loss to detect duplicate/semantically similar question pairs, using the Quora Question Pairs dataset.
